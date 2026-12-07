@@ -4,7 +4,7 @@
   "name": "Python SDK",
   "description": "Python interpreter, headers, pip and virtual environment tools.",
   "version": "3.14.3",
-  "image": "ghcr.io/containerpak/sdk-python@sha256:388f2c9d137bb6ecf75df9c0bf2073d7074fd7603c9d86b0e16145c703fe796b",
+  "image": "ghcr.io/containerpak/sdk-python@sha256:5ef8428a8a4c764f58d308c1a5da98159dbcfc7ff734dc4938bbc0fb6059eaac",
   "binaries": [
     "/usr/bin/python3",
     "/usr/bin/pip3"
